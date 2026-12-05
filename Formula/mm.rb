@@ -1,28 +1,28 @@
 class Mm < Formula
   desc "Generate a Conventional Commit message from Git changes and commit it"
   homepage "https://github.com/loclv/mm"
-  version "0.2.12"
+  version "0.2.13"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/loclv/mm/releases/download/release-v0.2.12/mm-aarch64-apple-darwin.tar.gz"
-      sha256 "474c7d4ff85275f7c470aceec35156ebd33a09c24fdfe79ea25c7230f39f36dd"
+      url "https://github.com/loclv/mm/releases/download/release-v0.2.13/mm-aarch64-apple-darwin.tar.gz"
+      sha256 "00eb1b22949b9db644af7590e89c7d2744aec685a1a1edea346459cb1503b32f"
     end
     on_intel do
-      url "https://github.com/loclv/mm/releases/download/release-v0.2.12/mm-x86_64-apple-darwin.tar.gz"
-      sha256 "92ec52f7783950bcf1bac29212da99678af2706241b244af20b07b4eb1f190e2"
+      url "https://github.com/loclv/mm/releases/download/release-v0.2.13/mm-x86_64-apple-darwin.tar.gz"
+      sha256 "79acbbd5da53f2b6c9b7ce8599cb8482ced91ade6b57d1205b2d68362fb42a4a"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/loclv/mm/releases/download/release-v0.2.12/mm-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "ea48daa7f4d46d23789a9ed1cc064ac2eac3ce3ddb58b484325bbacd2dac1d59"
+      url "https://github.com/loclv/mm/releases/download/release-v0.2.13/mm-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "0d663cb6264cf8beccd3b433dc1f6746070dedbbb4a7953674b559cfd595e9e4"
     end
     on_intel do
-      url "https://github.com/loclv/mm/releases/download/release-v0.2.12/mm-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "c0105ab7deb5d61b9d8cb675bf09d3f228661bae54a056a28967e9263b47d22a"
+      url "https://github.com/loclv/mm/releases/download/release-v0.2.13/mm-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "ea9dedd84e74d6d9b2a64013fc7524ea954fb8c25b841b09cf386086c9096422"
     end
   end
 
